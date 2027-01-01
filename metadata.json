@@ -1,0 +1,6 @@
+{
+  "name": "MA SUPER MART",
+  "description": "Premium international online shopping store in Pakistan offering curated electronics, fashion, automotive accessories, home essentials, beauty, and lifestyle goods with Cash on Delivery, 7-day returns, bilingual AI support, and a secure owner dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
